@@ -1,0 +1,109 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap');
+
+/*////////////////////////////////////////////////////////////////////////
+Table of Contents:
+    1. Global Styles
+    2. Typografie
+    3. Areas
+        3.1 Header
+        3.2 Testimonial
+        3.3 Support
+        3.4 Faq
+        3.5 Footer
+////////////////////////////////////////////////////////////////////////*/
+
+/*Grijs: #899CA0*/
+
+/*Donkergroen: #1C2B32*/
+
+/*////////////////////////
+    1. Global Styles
+////////////////////////*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+}
+/*////////////////////////
+    2. Typography
+////////////////////////*/
+
+
+
+/*////////////////////////
+    3. Areas
+////////////////////////*/
+
+
+
+/*///////////// 3.1 Header /////////////*/
+
+header {
+    background-image: url("../assets/images/mountains.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.header-content {
+    max-width: 1000px;
+    margin: 0 auto;
+
+    text-align: center;
+    padding: 80px 20px 360px 20px;
+}
+
+header input {
+    padding: 15px;
+    border-radius: 30px 0 0 30px;
+    background-color: rgba(255, 255, 255, 0.2);
+    color: black;
+    outline: none;
+    border: solid 2px #1C2B32;
+}
+
+header input::placeholder {
+    color: #1C2B32;
+    opacity: 0.8;
+}
+
+header button {
+    padding: 15px;
+    background-color: #1C2B32;
+    border-radius: 0 30px 30px 0;
+    cursor: pointer;
+    margin-left: -5px;
+    color: white;
+    outline: none;
+    border: solid 2px #1C2B32;
+}
+
+header h1 {
+    font-size: 100px;
+    color: #1C2B32;
+}
+
+header p {
+    font-size: 13px;
+    padding-bottom: 30px;
+}
+
+/*/////////////3.2 Testimonial /////////////*/
+main h2 {
+
+}
+
+
+/*///////////// 3.3 Support /////////////*/
+
+
+
+/*///////////// 3.4 Faq /////////////*/
+
+
+
+/*///////////// 3.5 Footer /////////////*/
