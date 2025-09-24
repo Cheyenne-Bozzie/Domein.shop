@@ -29,6 +29,15 @@ Table of Contents:
 body {
     font-family: 'Poppins', sans-serif;
 }
+
+a {
+    color: #899CA0;
+    text-decoration: underline;
+}
+
+a:hover {
+    text-decoration: none;
+}
 /*////////////////////////
     2. Typography
 ////////////////////////*/
@@ -58,38 +67,47 @@ header {
 }
 
 header input {
-    padding: 15px;
-    border-radius: 30px 0 0 30px;
+    padding: 30px;
+    border-radius: 35px 0 0 35px;
     background-color: rgba(255, 255, 255, 0.2);
     color: black;
     outline: none;
     border: solid 2px #1C2B32;
+    width: 400px;
+    height: 70px;
 }
 
 header input::placeholder {
     color: #1C2B32;
     opacity: 0.8;
+    font-size: 16px;
+    vertical-align: top;
+    padding-left: 10px;
 }
 
 header button {
-    padding: 15px;
     background-color: #1C2B32;
-    border-radius: 0 30px 30px 0;
+    border-radius: 0 35px 35px 0;
     cursor: pointer;
     margin-left: -5px;
     color: white;
     outline: none;
     border: solid 2px #1C2B32;
+    width: 230px;
+    height: 70px;
+    font-size: 16px;
+    vertical-align: top;
 }
 
 header h1 {
-    font-size: 100px;
+    font-size: 120px;
     color: #1C2B32;
 }
 
 header p {
-    font-size: 13px;
+    font-size: 16px;
     padding-bottom: 30px;
+    color: #1C2B32;
 }
 
 /*/////////////3.2 Testimonial /////////////*/
@@ -99,7 +117,30 @@ main h2 {
 
 
 /*///////////// 3.3 Support /////////////*/
+main {
+    font-size: 13px;
+    text-align: center;
+}
 
+section.support{
+    text-align: center;
+}
+
+section.support img {
+    width: 60%;
+    border-radius: 12px;
+}
+
+section.support button {
+    padding: 15px;
+    background-color: #1C2B32;
+    border-radius: 30px 30px 30px 30px;
+    cursor: pointer;
+    color: white;
+    outline: none;
+    border: solid 2px #1C2B32;
+    margin-top: 15px;
+}
 
 
 /*///////////// 3.4 Faq /////////////*/
